@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|c:\\users\\luna0_0\\desktop\\prack_11\\prack_11\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|c:\\users\\luna0_0\\desktop\\prack_11\\prack_11\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|c:\\users\\luna0_0\\desktop\\prack_11\\prack_11\\itextprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|solutionrelative:itextprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|c:\\users\\luna0_0\\desktop\\prack_11\\prack_11\\notesavefacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|solutionrelative:notesavefacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|c:\\users\\luna0_0\\desktop\\prack_11\\prack_11\\processadddate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|solutionrelative:processadddate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|c:\\users\\luna0_0\\desktop\\prack_11\\prack_11\\processdeleteprobel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4452CB35-E72D-5D78-9F1C-A8AFDA82DC27}|prack_11.csproj|solutionrelative:processdeleteprobel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-15T13:54:24.831Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwDoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T13:54:16.462Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NoteSaveFacade.cs",
+              "DocumentMoniker": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\NoteSaveFacade.cs",
+              "RelativeDocumentMoniker": "NoteSaveFacade.cs",
+              "ToolTip": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\NoteSaveFacade.cs",
+              "RelativeToolTip": "NoteSaveFacade.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T18:11:04.88Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProcessAddDate.cs",
+              "DocumentMoniker": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\ProcessAddDate.cs",
+              "RelativeDocumentMoniker": "ProcessAddDate.cs",
+              "ToolTip": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\ProcessAddDate.cs",
+              "RelativeToolTip": "ProcessAddDate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T17:12:58.093Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProcessDeleteProbel.cs",
+              "DocumentMoniker": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\ProcessDeleteProbel.cs",
+              "RelativeDocumentMoniker": "ProcessDeleteProbel.cs",
+              "ToolTip": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\ProcessDeleteProbel.cs",
+              "RelativeToolTip": "ProcessDeleteProbel.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAxwCUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T17:12:07.181Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ITextProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\ITextProcessor.cs",
+              "RelativeDocumentMoniker": "ITextProcessor.cs",
+              "ToolTip": "C:\\Users\\LUNA0_0\\Desktop\\prack_11\\prack_11\\ITextProcessor.cs",
+              "RelativeToolTip": "ITextProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T17:11:32.627Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
